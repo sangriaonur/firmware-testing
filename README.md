@@ -1,17 +1,17 @@
 # Firmware Testing
 
-Regression and validation testing for home networking firmware across multiple Verizon gateway platforms: **CHR series**, **Titan SU**, and **PRPL stack** devices.
+Regression and validation testing for home networking firmware across multiple gateway and router platforms.
 
 ---
 
 ## Platforms Tested
 
-| Platform | Firmware | Description |
-|----------|---------|-------------|
-| **CHR (CHR30A)** | Multiple builds | Verizon home gateway |
-| **Titan II** | SU 3.3.0.19+ | Dual-band home router |
-| **PRPL** | Various | Open-source home gateway stack |
-| **SSDI** | v1.5.1, v1.5.2, v2.0 | Service delivery platform |
+| Platform Type | Description |
+|--------------|-------------|
+| **Home Gateway** | ISP-grade home gateway devices |
+| **Dual-band Router** | Consumer dual-band home routers |
+| **Open-source Gateway Stack** | Open-source home gateway reference platform |
+| **Service Delivery Platform** | End-to-end service provisioning platform |
 
 ---
 
@@ -41,9 +41,9 @@ Full functional regression suite run against each new firmware build:
 
 ---
 
-## SSDI Platform (v1.5.1 → v2.0)
+## Service Delivery Platform Testing
 
-SSDI (Service & Self-Service Delivery Infrastructure) regression campaigns:
+Multi-release regression campaigns covering:
 - 30+ test directories per release
 - UI/UX regression (ordering flows, provisioning)
 - API contract testing
@@ -51,24 +51,12 @@ SSDI (Service & Self-Service Delivery Infrastructure) regression campaigns:
 
 ---
 
-## PRPL Stack Testing
+## Open-Source Gateway Stack Testing
 
-PRPL is an open-source home gateway reference platform:
 - Middleware layer validation
-- OpenWrt package integration testing
+- Package integration testing
 - Security hardening verification
-- SON (Self-Organizing Network) cloud API testing
-
-Reference: `VZ BHRx1 SON Cloud API Specification for Agent - Issue 1.8R2.pdf`
-
----
-
-## Titan SU Regression
-
-| Build | Status | Notes |
-|-------|--------|-------|
-| SU 3.3.0.19 | Tested | Full regression pass |
-| CHR firmware builds | Ongoing | Per-sprint regression |
+- Self-Organizing Network (SON) cloud API testing
 
 ---
 
@@ -92,7 +80,7 @@ Found → Logged in Jira → Reproduced → Root Cause Analysis → Fix Verified
 ```
 
 All defects include:
-- Firmware build number
+- Firmware build identifier
 - Reproduction steps
 - Expected vs actual result
 - Screenshot/video evidence
